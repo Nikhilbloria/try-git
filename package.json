@@ -1,0 +1,15 @@
+{
+  "name": "docker-node",
+  "version": "0.1.0",
+  "description": "Simple Docker-ready Node.js application",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.4"
+  },
+  "keywords": ["docker", "node", "example"],
+  "author": "",
+  "license": "MIT"
+}
